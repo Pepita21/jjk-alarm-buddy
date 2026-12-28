@@ -1,0 +1,8 @@
+# Your own picture, animations, sounds and name stay on your computer.
+DeskBuddy/src/
+
+.DS_Store
+build/
+*.bin
+*.elf
+secrets.h
